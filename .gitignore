@@ -1,0 +1,23 @@
+# Dependency directories
+node_modules/
+target/
+
+# Compilation output
+dist/
+build/
+*.class
+*.jar
+
+# IDE files (IntelliJ/VS Code)
+.idea/
+*.iml
+.vscode/
+
+# Environment variables
+.env
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
