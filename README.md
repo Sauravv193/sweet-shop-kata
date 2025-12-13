@@ -95,6 +95,15 @@ UPDATE users SET role = 'ADMIN' WHERE username = 'your_username';
 Then logout and login again to see Admin options (Add/Restock/Delete).
 
 ------------------------------------------------------------
+Screenshots of final application in action.
+
+<img width="516" height="630" alt="image" src="https://github.com/user-attachments/assets/14d6fa80-8c62-48ad-8c43-f54156bc925b" />
+<img width="516" height="630" alt="image" src="https://github.com/user-attachments/assets/ca1aa9b7-f79a-4d87-8a5d-f8f6610f7e4a" />
+<img width="1523" height="689" alt="image" src="https://github.com/user-attachments/assets/2163b899-3d42-4f32-88d7-afa2fd5dc40c" />
+
+------------------------------------------------------------
+
+------------------------------------------------------------
 AI USAGE (Reflection)
 ------------------------------------------------------------
 
