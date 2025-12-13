@@ -1,10 +1,33 @@
 Sweet Shop Management System
 ----------------------------
 
-A full-stack inventory management system built for the Coding Kata.
-Backend: Spring Boot (JWT, Spring Security, JPA)
-Frontend: React (Vite + Tailwind)
-Database: PostgreSQL
+📖 About the Project
+
+The Sweet Shop Management System is a full-stack inventory application designed to simulate a real-world e-commerce environment. It addresses the challenge of managing dynamic stock levels while ensuring secure access for different types of users.
+
+The application is built around three core pillars:
+
+Security: Implements Role-Based Access Control (RBAC) using JWT (JSON Web Tokens). This ensures that while customers can seamlessly browse and purchase, sensitive administrative actions (like restocking or deleting items) are strictly locked behind Admin privileges.
+
+Data Integrity: Features robust backend logic to prevent over-selling. The system automatically validates stock levels before every purchase transaction, ensuring inventory counts never drop below zero.
+
+User Experience: A responsive, clean React frontend that adapts the interface based on the logged-in user's role—hiding complex management tools from regular customers to keep the shopping experience simple and intuitive.
+
+✨ Key Features
+
+Secure Authentication: User registration and login with BCrypt password hashing and JWT issuance.
+
+Role-Based Dashboards:
+
+Customer View: Clean product grid, search/filtering, and Buy functionality.
+
+Admin View: Exclusive access to an Add Inventory panel, delete capabilities, and one-click restocking tools.
+
+Real-Time Inventory Logic: Buy actions instantly decrement stock in the PostgreSQL database; items automatically disable when stock hits 0.
+
+Search & Filter: Optimized backend JPA queries allow for instant searching by name or category.
+
+Test-Driven Development (TDD): Critical business logic is verified using JUnit 5 and Mockito to ensure reliability.
 
 Technologies Used:
 - Java 17
